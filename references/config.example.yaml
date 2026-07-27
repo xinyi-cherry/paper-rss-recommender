@@ -1,0 +1,211 @@
+feeds:
+  # IEEE/ComSoc journals and magazines. IEEE Xplore TOC feeds may occasionally
+  # require adjustment if IEEE changes publication identifiers or RSS paths.
+  - name: IEEE Transactions on Communications
+    url: https://ieeexplore.ieee.org/rss/TOC26.XML
+  - name: IEEE Transactions on Wireless Communications
+    url: https://ieeexplore.ieee.org/rss/TOC7693.XML
+  - name: IEEE Journal on Selected Areas in Communications
+    url: https://ieeexplore.ieee.org/rss/TOC49.XML
+  - name: IEEE Communications Magazine
+    url: https://ieeexplore.ieee.org/rss/TOC35.XML
+  - name: IEEE Communications Surveys and Tutorials
+    url: https://ieeexplore.ieee.org/rss/TOC9739.XML
+
+  # arXiv categories useful for communication/networking preprints.
+  - name: arXiv Electrical Engineering and Systems Science - Signal Processing
+    url: https://rss.arxiv.org/rss/eess.SP
+  - name: arXiv Computer Science - Information Theory
+    url: https://rss.arxiv.org/rss/cs.IT
+  - name: arXiv Computer Science - Networking and Internet Architecture
+    url: https://rss.arxiv.org/rss/cs.NI
+  - name: arXiv Electrical Engineering and Systems Science - Systems and Control
+    url: https://rss.arxiv.org/rss/eess.SY
+  - name: arXiv Computer Science - Multiagent Systems
+    url: https://rss.arxiv.org/rss/cs.MA
+  - name: arXiv Computer Science - Machine Learning
+    url: https://rss.arxiv.org/rss/cs.LG
+
+research_directions:
+  - name: Semantic Communications
+    keywords:
+      - semantic communication
+      - semantic communications
+      - semantic-aware communication
+      - semantics-aware communication
+      - task-oriented communication
+      - goal-oriented communication
+      - meaning-aware communication
+      - intent-aware communication
+      - knowledge-driven communication
+      - knowledge graph
+      - information bottleneck
+      - joint source-channel coding
+      - deep joint source-channel coding
+      - JSCC
+      - deep JSCC
+      - end-to-end communication
+      - source-channel coding
+      - 6G
+      - wireless
+      - edge intelligence
+    required_keywords:
+      - semantic communication
+      - semantic communications
+      - semantic-aware
+      - semantics-aware
+      - task-oriented communication
+      - goal-oriented communication
+      - joint source-channel coding
+      - JSCC
+    exclude_keywords:
+      - semantics of programming languages
+      - semantic segmentation
+      - semantic web
+    weight: 1.35
+
+  - name: Multi-Agent Wireless Networks
+    keywords:
+      - multi-agent
+      - multi agent
+      - multiagent
+      - MARL
+      - multi-agent reinforcement learning
+      - cooperative learning
+      - decentralized learning
+      - distributed learning
+      - distributed optimization
+      - game theory
+      - mean-field game
+      - federated learning
+      - swarm intelligence
+      - UAV network
+      - vehicular network
+      - device-to-device
+      - D2D
+      - cell-free
+      - edge network
+      - wireless network
+      - 6G
+    required_keywords:
+      - multi-agent
+      - multi agent
+      - multiagent
+      - MARL
+      - decentralized
+      - distributed
+      - cooperative
+    exclude_keywords:
+      - social network analysis
+      - software agent
+    weight: 1.2
+
+  - name: Wireless Resource Allocation
+    keywords:
+      - resource allocation
+      - radio resource allocation
+      - power allocation
+      - spectrum allocation
+      - bandwidth allocation
+      - channel allocation
+      - subcarrier allocation
+      - user association
+      - scheduling
+      - beamforming
+      - precoding
+      - interference management
+      - network slicing
+      - computation offloading
+      - edge computing
+      - mobile edge computing
+      - NOMA
+      - massive MIMO
+      - cell-free massive MIMO
+      - reconfigurable intelligent surface
+      - intelligent reflecting surface
+      - RIS
+      - energy efficiency
+      - latency
+      - QoS
+      - wireless
+      - 5G
+      - 6G
+    required_keywords:
+      - resource allocation
+      - power allocation
+      - spectrum allocation
+      - bandwidth allocation
+      - channel allocation
+      - scheduling
+      - beamforming
+      - network slicing
+      - offloading
+    exclude_keywords:
+      - cloud-only
+      - data center scheduling
+    weight: 1.25
+
+  - name: Reinforcement Learning for Communications
+    keywords:
+      - reinforcement learning
+      - deep reinforcement learning
+      - DRL
+      - Q-learning
+      - deep Q-network
+      - DQN
+      - actor-critic
+      - policy gradient
+      - PPO
+      - DDPG
+      - SAC
+      - Markov decision process
+      - MDP
+      - multi-agent reinforcement learning
+      - MARL
+      - resource allocation
+      - power control
+      - spectrum access
+      - dynamic spectrum access
+      - scheduling
+      - beamforming
+      - network slicing
+      - edge computing
+      - wireless network
+      - communication network
+      - 5G
+      - 6G
+    required_keywords:
+      - reinforcement learning
+      - deep reinforcement learning
+      - DRL
+      - Q-learning
+      - DQN
+      - actor-critic
+      - policy gradient
+      - PPO
+      - DDPG
+      - SAC
+      - Markov decision process
+      - MDP
+      - MARL
+    exclude_keywords:
+      - robotics-only
+      - game playing
+      - Atari
+    weight: 1.3
+
+settings:
+  max_items_per_feed: 50
+  max_recommendations: 30
+  min_score: 2.5
+  lookback_days: 14
+  # For --mode daily-digest. A value of 2 means report-date and previous day.
+  daily_lookback_days: 2
+  # Some feeds omit dates. Keep false for strict daily/yesterday dynamics.
+  daily_include_undated: false
+  title_weight: 3.0
+  summary_weight: 1.0
+  category_weight: 1.5
+  recent_bonus: 1.0
+  exclude_penalty: 4.0
+  include_below_threshold: false

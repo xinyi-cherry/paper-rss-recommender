@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper RSS Recommender"
+  short_description: "Codex-ranked paper RSS recommendations and daily communication research dynamics"
+  default_prompt: "Use $paper-rss-recommender to fetch today's or yesterday's communication-field RSS candidates with --mode daily-digest, analyze titles and abstracts, and write a Chinese ranked daily research-dynamics report with importance, recommendation level, innovation points, paper introductions, and recommendation reasons."
